@@ -1,1 +1,62 @@
 /*  your css code here. If applicable */
+*{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* ========== modal background ========== */
+        .modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.5);
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* ========== modal content ========== */
+        .modal-content {
+            width: 60vw;
+            background: white;
+            border-radius: 6px;
+            overflow: hidden;
+            transform: translateY(-200px);
+            opacity: 0;
+            animation: none;
+        }
+
+        /* slide down animation */
+        @keyframes slideDown {
+            from {
+                transform: translateY(-200px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        /* header */
+        .modal-header {
+            background: green;
+            color: white;
+            padding: 10px 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .close-modal {
+            font-size: 25px;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            color: white;
+        }
+
+        /* body */
+        .modal-body {
+            padding: 20px;
+        }
